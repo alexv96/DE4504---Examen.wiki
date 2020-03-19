@@ -16,6 +16,6 @@ proceso de compra de peajes por parte de empresas particulares y fiscales, el cu
 * Api WhatsApp.
 
 # Capturas del Proyecto
-<a href="https://ibb.co/3cWCwbZ"><img src="https://i.ibb.co/Pg46RyH/ayuda.png" alt="ayuda" border="0"></a>
-<a href="https://ibb.co/59vR86t"><img src="https://i.ibb.co/pPZLzxG/index.png" alt="index" border="0"></a>
-<a href="https://ibb.co/DbHh7Q2"><img src="https://i.ibb.co/W34ZcfJ/ubicacion.png" alt="ubicacion" border="0"></a>
+<img src="https://i.ibb.co/pPZLzxG/index.png" alt="index" border="0">
+<img src="https://i.ibb.co/Pg46RyH/ayuda.png" alt="ayuda" border="0">
+<img src="https://i.ibb.co/W34ZcfJ/ubicacion.png" alt="ubicacion" border="0">
